@@ -39,7 +39,7 @@ To solve this, both sender and receiver share a secret key. This key never trave
 
 Whenever the sender fires a webhook, it uses the payload, timestamp, and secret key to generate a unique signature and sends it in the request headers.
 
-Whenever the receiver gets the request, it generates the signature again using the same payload, timestamp, and secret key and compares the two. If they match the request is genuine. If they don't, it gets rejected.
+On the other end, the receiver generates the same signature using the same three inputs and compares them. If they match the request is genuine. If they don't, it gets rejected.
 
 The timestamp adds another layer of protection. Without it, someone could intercept a valid signed request and resend it later — same signature, receiver accepts it again. Including the timestamp in what gets signed lets the receiver reject anything older than 5 minutes.
 
