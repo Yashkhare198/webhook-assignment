@@ -270,6 +270,8 @@ curl -X POST http://localhost:3000/orders \
   -d '{"amount": 100, "status": "pending"}'
 ```
 
+You can also use Postman — send a `POST` request to `http://localhost:3000/orders` with a JSON body `{"amount": 100, "status": "pending"}`.
+
 ### What You Should See
 
 Sender terminal:
